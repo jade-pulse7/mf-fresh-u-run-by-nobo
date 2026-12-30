@@ -15,7 +15,7 @@ RECEIPT = (
 )
 
 
-def write_line(out_dir, text):
+def tulis_baris(out_dir, text):
     """Create out_dir if needed and write text plus a newline to entry.txt."""
     os.makedirs(out_dir, exist_ok=True)
     path = os.path.join(out_dir, "entry.txt")
@@ -26,7 +26,7 @@ def write_line(out_dir, text):
 
 def main():
     out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    write_line(out_dir, RECEIPT)
+    tulis_baris(out_dir, RECEIPT)
 
 
 if __name__ == "__main__":
